@@ -1,0 +1,57 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.docx
+
+# Local planning notes
+PLAN_LR3.md
+
+# Local heavy artifacts
+*.bin
+*.safetensors
+*.zip
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Local lab artifacts that should stay outside the repo
+artifacts_from_lr1/
+artifacts_from_lr2/lora_adapter_variant20/
+artifacts_from_lr2/*.ipynb
+
+# Keep lightweight LR2 results if needed for the report
+!artifacts_from_lr2/
+!artifacts_from_lr2/results/
+!artifacts_from_lr2/results/*.json
+!artifacts_from_lr2/results/*.png
+!artifacts_from_lr2/results/rank_comparison/
+!artifacts_from_lr2/results/rank_comparison/*.json
+
+# Keep service files visible in the repository
+!requirements.txt
